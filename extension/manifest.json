@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "ThreadAwareReply",
+  "version": "1.0",
+  "description": "AI-powered email reply assistant for Gmail",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://mail.google.com/*", "http://localhost:8000/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "web_accessible_resources": [
+    { "resources": ["icon16.png", "icon48.png", "icon128.png"], "matches": ["https://mail.google.com/*"] }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ThreadAwareReply",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  }
+}

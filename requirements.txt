@@ -1,0 +1,8 @@
+langchain-core
+langchain-openai
+langchain-groq
+langgraph
+pydantic>=2.0
+python-dotenv
+nltk
+grandalf
